@@ -1,0 +1,39 @@
+{
+  "feature_names": [
+    "GENDER",
+    "AGE",
+    "SMOKING",
+    "YELLOW_FINGERS",
+    "ANXIETY",
+    "PEER_PRESSURE",
+    "CHRONIC DISEASE",
+    "FATIGUE ",
+    "ALLERGY ",
+    "WHEEZING",
+    "ALCOHOL CONSUMING",
+    "COUGHING",
+    "SHORTNESS OF BREATH",
+    "SWALLOWING DIFFICULTY",
+    "CHEST PAIN"
+  ],
+  "target_column": "LUNG_CANCER",
+  "numeric_features": [
+    "AGE",
+    "SMOKING",
+    "YELLOW_FINGERS",
+    "ANXIETY",
+    "PEER_PRESSURE",
+    "CHRONIC DISEASE",
+    "FATIGUE ",
+    "ALLERGY ",
+    "WHEEZING",
+    "ALCOHOL CONSUMING",
+    "COUGHING",
+    "SHORTNESS OF BREATH",
+    "SWALLOWING DIFFICULTY",
+    "CHEST PAIN"
+  ],
+  "categorical_features": [
+    "GENDER"
+  ]
+}
